@@ -1,6 +1,7 @@
 #pragma once
 
 #include <string>
+#include "data/vehicle.h"
 
 namespace config {
     // Sức chứa tối đa của bãi gửi xe
