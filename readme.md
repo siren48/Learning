@@ -1,5 +1,12 @@
 cách build dự án
+lần đầu 
 
-cmake --build build -j$(nproc) && ./build/<Bienso_app>
+cd BienSoProject
+mkdir build && cd build
+cmake -DCMAKE_BUILD_TYPE=Release ..
+make -j4
 
-cmake --build build -j$
+các lần sau
+
+cd build
+make -j4
