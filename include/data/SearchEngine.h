@@ -38,7 +38,7 @@ public:
                                         std::size_t limit = 5) const;
 
     // statistics for one day, date = "YYYY-MM-DD"
-    ParkingStats stats(const std::string& date, int capacity = MAX_CAPACITY) const;
+    ParkingStats stats(const std::string& date, int capacity = config::MAX_CAPACITY) const;
 
     static int levenshtein(const std::string& a, const std::string& b);
 

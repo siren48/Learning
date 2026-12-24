@@ -19,6 +19,7 @@ public:
     PlateDetector(const std::string& modelPath, int inputSize = config::PLATE_INPUT_SIZE, float confThres = config::PLATE_CONF_THRES, float nmsThres = config::PLATE_NMS_THRES);
     std::vector<Detection> detect(const cv::Mat& img);
     bool cropBest(const cv::Mat& img, cv::Mat& plate);
+    static bool compareConf(const Detection& a, const Detection& b);
 };
 
 

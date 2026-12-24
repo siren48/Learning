@@ -8,7 +8,7 @@ find_package(OpenCV REQUIRED)
 
 set(SOURCES
     src/main.cpp 
-    src/PlateDetector.cpp 
+    src/recognition/PlateDetector.cpp 
 )
 
 add_executable(Bienso_app ${SOURCES})
@@ -18,4 +18,4 @@ target_include_directories(Bienso_app PRIVATE
     ${OpenCV_INCLUDE_DIRS}
 )
 
-target_link_libraries(Bienso_app PRIVATE ${OpenCV_INCLUDE_DIRS})
+target_link_libraries(Bienso_app PRIVATE ${OpenCV_LIBS})

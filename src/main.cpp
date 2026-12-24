@@ -1,15 +1,18 @@
-#include <opencv2/opencv.hpp>
 #include <iostream>
+#include "recognition/PlateDetector.h"
 
 int main() {
-    // In ra phiên bản OpenCV đang sử dụng
-    std::cout << "OpenCV version: " << CV_VERSION << std::endl;
-
-    // Tạo một ảnh đen kích thước 400x400 và vẽ một hình tròn màu xanh lá
-    cv::Mat image = cv::Mat::zeros(400, 400, CV_8UC3);
-    cv::circle(image, cv::Point(200, 200), 100, cv::Scalar(0, 255, 0), -1);
-
-    cv::imshow("Test OpenCV", image);
-    cv::waitKey(0);
-    return 0;
+    try {
+        PlateDetector det(config::DATA_MODEL);
+        cv::Mat img = cv::imread("images/xe.jpg");
+        for (auto& d : det.detect(img)) {
+            cv::rectangle(img, d.box, {0, 255, 0}, 2);
+            std::cout << "conf = " << d.confidence << "\n";
+        }
+        cv::imshow("Ket qua", img);
+        cv::waitKey(0);
+    } catch (const std::exception& e) {
+        std::cerr << "Loi: " << e.what() << "\n";
+        return 1;
+    }
 }
