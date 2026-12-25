@@ -6,6 +6,12 @@ namespace config {
     constexpr int MAX_CAPACITY = 200;
 
     // Đường dẫn file CSV lưu trữ dữ liệu xe
+    inline const std::string PLATE_MODEL = "model/plate_detector.onnx";
+    inline const std::string DATA_FILE   = "data/vehicles.csv";
+
+    constexpr int PLATE_INPUT_SIZE = 640;
+    constexpr float PLATE_CONF_THRES = 0.4f;
+    constexpr float PLATE_NMS_THRES = 0.45f;
 
     // Đơn giá gửi xe theo giờ (VNĐ)
     inline constexpr double MOTORBIKE_RATE_PER_HOUR = 5000.0;

@@ -1,12 +1,9 @@
 cách build dự án
 lần đầu 
 
-cd BienSoProject
-mkdir build && cd build
-cmake -DCMAKE_BUILD_TYPE=Release ..
-make -j4
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release   # chỉ cần lần đầu hoặc khi sửa CMakeLists.txt
+cmake --build build -j4                          # build
+./build/Bienso_app     
 
-các lần sau
-
-cd build
-make -j4
+tu lan sau 
+cmake --build build -j4 && ./build/Bienso_app
