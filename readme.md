@@ -1,9 +1,9 @@
 cách build dự án
 lần đầu 
-
-cmake -S . -B build -DCMAKE_BUILD_TYPE=Release   # chỉ cần lần đầu hoặc khi sửa CMakeLists.txt
-cmake --build build -j4                          # build
-./build/Bienso_app     
+moi lan sua code
+cd C:\Users\PC\Documents\Learning
+cmake -S . -B build -DCMAKE_TOOLCHAIN_FILE="C:/Users/PC/vcpkg/scripts/buildsystems/vcpkg.cmake"
 
 tu lan sau 
-cmake --build build -j4 && ./build/Bienso_app
+cmake --build build --config Release
+.\build\Release\Bienso_app.exe
