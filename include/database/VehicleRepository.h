@@ -25,9 +25,4 @@ private:
     std::vector<Vehicle> vehicles_;
     // Hàm phụ trợ tính phí theo thời gian gửi (làm tròn lên theo giờ, tối thiểu 1 giờ)
     static double calculateFee(VehicleType type, std::time_t checkIn, std::time_t checkOut);
-    // Hàm phụ trợ chuyển đổi enum <-> chuỗi khi đọc/ghi CSV
-    static std::string typeToString(VehicleType type);
-    static VehicleType stringToType(const std::string& str);
-    static std::string statusToString(ParkingStatus status);
-    static ParkingStatus stringToStatus(const std::string& str);
 };
