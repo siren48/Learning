@@ -1,6 +1,7 @@
 #pragma once
 #include <string>
 
+int main(){
 namespace config {
     // Sức chứa tối đa của bãi gửi xe
     constexpr int MAX_CAPACITY = 200;
@@ -23,4 +24,5 @@ namespace config {
     // Đơn giá gửi xe theo giờ (VNĐ)
     inline constexpr double MOTORBIKE_RATE_PER_HOUR = 5000.0;
     inline constexpr double CAR_RATE_PER_HOUR = 20000.0;
+}
 }
