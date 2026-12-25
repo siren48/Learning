@@ -13,7 +13,7 @@ enum class ParkingStatus {
 };
 // Thông tin một lượt gửi xe
 struct Vehicle {
-    std::string licensePlate;                         // Biển số xe đã chuẩn hóa (VD: "29E1-45678")
+    std::string licensePlate;                         // Biển số xe đã chuẩn hóa (VD: "29E145678")
     VehicleType type = VehicleType::MOTORBIKE;        // Loại xe
     std::time_t checkInTime = 0;                      // Thời điểm vào
     std::time_t checkOutTime = 0;                     // Thời điểm ra (0 nếu chưa ra)
